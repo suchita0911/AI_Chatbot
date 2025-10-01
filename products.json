@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Acer Nitro 5",
+    "price": 1150,
+    "features": ["16GB RAM", "NVIDIA RTX 3060 GPU", "512GB SSD", "Gaming"],
+    "use_cases": ["gaming", "video editing"]
+  },
+  {
+    "name": "Dell XPS 13",
+    "price": 1250,
+    "features": ["16GB RAM", "Intel Iris Xe", "1TB SSD", "Lightweight"],
+    "use_cases": ["business", "portability"]
+  },
+  {
+    "name": "MacBook Air M2",
+    "price": 1300,
+    "features": ["8GB RAM", "Apple M2 Chip", "256GB SSD", "Retina Display"],
+    "use_cases": ["design", "casual use"]
+  },
+  {
+    "name": "HP Omen 16",
+    "price": 1400,
+    "features": ["32GB RAM", "NVIDIA RTX 3070", "1TB SSD", "Gaming"],
+    "use_cases": ["gaming", "AI workloads"]
+  },
+  {
+    "name": "Lenovo ThinkPad X1 Carbon",
+    "price": 1450,
+    "features": ["16GB RAM", "Intel i7", "512GB SSD", "Business"],
+    "use_cases": ["office", "programming"]
+  }
+]
